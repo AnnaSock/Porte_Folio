@@ -28,10 +28,10 @@ const Footer = ({ activeSection }) => {
               {/* Right Section */}
               <div className="text-center md:text-right">
                 <p className="text-gray-400 text-sm mb-2">
-                  © {currentYear} Mary Vonne Diallo. Tous droits réservés.
+                  © {currentYear} Anna Khadidiatou Sock. Tous droits réservés.
                 </p>
                 <p className="text-gray-500 text-xs">
-                  Développé avec React, Framer Motion et Tailwind CSS.
+                  Développé avec React, NodeJS et Tailwind CSS.
                 </p>
               </div>
             </div>

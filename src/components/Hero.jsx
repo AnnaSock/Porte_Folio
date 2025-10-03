@@ -53,7 +53,7 @@ const Hero = ({ onOpenQuoteModal }) => {
           {/* Right Column */}
           <div className="flex justify-center md:justify-end">
             <img
-              src="/image.png"
+              src="/image.jpg"
               alt={personalInfo.name}
               className="w-80 h-80 md:w-96 md:h-96 object-cover shadow-lg ring-4 ring-white dark:ring-gray-700"
             />

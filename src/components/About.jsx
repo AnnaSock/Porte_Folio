@@ -4,7 +4,7 @@ import { personalInfo, skillLevels } from '../data/portfolio';
 const About = () => {
   const skillCategories = [
     { key: 'frontend', title: 'Frontend', icon: Code, color: 'bg-blue-500' },
-    { key: 'backend', title: 'Backend', icon: Server, color: 'bg-green-500' },
+    { key: 'backend', title: 'Backend', icon: Server, color: 'bg-accent' },
     { key: 'database', title: 'Base de données', icon: Database, color: 'bg-purple-500' },
     { key: 'design', title: 'Design', icon: Palette, color: 'bg-pink-500' },
     { key: 'uiux', title: 'UI/UX Design', icon: Users, color: 'bg-indigo-500' },

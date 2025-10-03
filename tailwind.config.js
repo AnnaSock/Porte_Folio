@@ -9,6 +9,7 @@ export default {
     extend: {
       colors: {
         primary: '#10b981', // green accent
+        accent: '#B02E0C', // custom accent color
       },
     },
   },
